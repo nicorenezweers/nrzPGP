@@ -2,7 +2,7 @@ manifestVersion: 1
 id: nrz-pgp
 category: developer
 name: nrzPGP
-version: "1.0.0"
+version: "1.1.0"
 tagline: "PGP-Client mit Profilen, Pruefer und Tresor - Schluessel nie im Klartext"
 icon: http://100.78.107.162:8390/nicorenezweers/nrzStore/raw/branch/main/nrz-pgp/icon.png
 port: 8540
